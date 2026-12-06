@@ -1,65 +1,276 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3x3 Colored Button Grid</title>
-  <style>
-    /* Grid container: creates 3 equal columns */
-    .button-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 15px; /* Space between rows and columns */
-      max-width: 600px;
-      margin: 40px auto;
-    }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3x3 Colored Button Grid</title>
+    <style>
 
-    /* Shared styling for all buttons */
-    .btn {
-      padding: 16px 20px;
-      font-size: 16px;
-      font-weight: bold;
-      color: white;
-      border: none;
-      border-radius: 100px;
-      cursor: pointer;
-      transition: opacity 0.2s ease;
-    }
+      body{ background-color:#ecb3dd;}
 
-    .btn:hover {
-      opacity: 0.85;
-    }
+      /* Grid container: creates 3 equal columns */
+      .button-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 15px; /* Space between rows and columns */
+        max-width: 600px;
+        margin: 40px auto;
+        
+      }
 
-    /* Individual button colors */
-    .btn-1 { background-color: #3fe639; } /* Red */
-    .btn-2 { background-color: #f4a261; } /* Orange */
-    .btn-3 { background-color: #e9c46a; color: #222; } /* Yellow with dark text */
-    .btn-4 { background-color: #2a9d8f; } /* Teal */
-    .btn-5 { background-color: #457b9d; } /* Steel Blue */
-    .btn-6 { background-color: #1d3557; } /* Navy */
-    .btn-7 { background-color: #8338ec; } /* Purple */
-    .btn-8 { background-color: #ff006e; } /* Magenta */
-    .btn-9 { background-color: #38b000; } /* Green */
-  </style>
-</head>
-<body>
+      /* Shared styling for all buttons */
+      .btn {
+        padding: 16px 20px;
+        font-size: 16px;
+        font-weight: bold;
+        color: rgb(237, 253, 255);
+        border: none;
+        border-radius: 100px;
+        transition: opacity 0.2s ease;
+      }
 
-  <div class="button-grid">
-    <!-- Row 1 -->
-    <button class="btn btn-1">Home</button>
-    <button class="btn btn-2">Profile</button>
-    <button class="btn btn-3">Messages</button>
+      .btn:hover {
+        opacity: 0.85;
+      }
 
-    <!-- Row 2 -->
-    <button class="btn btn-4">Settings</button>
-    <button class="btn btn-5">Analytics</button>
-    <button class="btn btn-6">Reports</button>
+      .slider {
+        display: block;
+        width: 100%;
+        margin-top: 5px;
+      }
 
-    <!-- Row 3 -->
-    <button class="btn btn-7">Billing</button>
-    <button class="btn btn-8">Support</button>
-    <button class="btn btn-9">Log Out</button>
-  </div>
+      /* Individual button colors */
+      .btn-1 {
+        background-color: #6ffa6a;
+      }
+      .btn-2 {
+        background-color: #fe8726;
+      }
+      .btn-3 {
+        background-color: #e5d600;
+        color: #b50000;
+      }
+      .btn-4 {
+        background-color: #cd0b99;
+      }
+      .btn-5 {
+        background-color: #4a46a2;
+      }
+      .btn-6 {
+        background-color: #ffa616;
+      }
+      .btn-7 {
+        background-color: #aaef76;
+      }
+      .btn-8 {
+        background-color: #972a3e;
+      }
+      .btn-9 {
+        background-color: #ffe730;
+      }
+      .btn-10 {
+        background-color: #493612;
+      }
+      .btn-11 {
+        background-color: #ab8a41;
+      }
+      .btn-12 {
+        background-color: #7cdd27;
+      }
+      .btn-13 {
+        background-color: #e0c82c;
+      }
+      .btn-14 {
+        background-color: #ff1b13;
+      }
+      .btn-15 {
+        background-color: #335424;
+      }
+      .btn-16 {
+        background-color: #f431a6;
+      }
+      .btn-17 {
+        background-color: #ffa39e;
+      }
+      .btn-18 {
+        background-color: #fc5656;
+      }
+      .btn-19 {
+        background-color: #17054f;
+      }
+      .btn-20 {
+        background-color: #f1ff26;
+      }
 
-</body>
+      //cursors
+      
+      .btn-1 {
+        cursor: pointer;
+      }
+      .btn-2 {
+        cursor: crosshair;
+      }
+      .btn-3 {
+        cursor: wait;
+      }
+      .btn-4 {
+        cursor: progress;
+      }
+      .btn-5 {
+        cursor: help;
+      }
+      .btn-6 {
+        cursor: text;
+      }
+      .btn-7 {
+        cursor: move;
+      }
+      .btn-8 {
+        cursor: grab;
+      }
+      .btn-9 {
+        cursor: copy;
+      }
+      .btn-10 {
+        cursor: cell;
+      }
+      .btn-11 {
+        cursor: pointer;
+      }
+      .btn-12 {
+        cursor: crosshair;
+      }
+      .btn-13 {
+        cursor: wait;
+      }
+      .btn-14 {
+        cursor: progress;
+      }
+      .btn-15 {
+        cursor: help;
+      }
+      .btn-16 {
+        cursor: text;
+      }
+      .btn-17 {
+        cursor: move;
+      }
+      .btn-18 {
+        cursor: grab;
+      }
+      .btn-19 {
+        cursor: copy;
+      }
+      .btn-20 {
+        cursor: cell;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="button-grid">
+      <!-- Row 1 -->
+
+      <div id="button-item">
+        <button class="btn btn-1">Lettuce</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-2">Carrot</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-3">Pizza</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-10">Burger</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-13">French Fry</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-16">Beet</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-19">Blackberry</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <!-- Row 2 -->
+      <div id="button-item">
+        <button class="btn btn-4">Dragonfruit</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-5">Blueberry</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-6">Orange</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-11">Chicken</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-14">Tomato</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-17">Salmon</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-20">Lemon</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <!-- Row 3 -->
+
+      <div id="button-item">
+        <button class="btn btn-7">Celery</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-8">Rasberry</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-9">Banana</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-12">Apple</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-15">Spinach</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+
+      <div id="button-item">
+        <button class="btn btn-18">Strawberry</button>
+        <input id="slider" type="range" min="0" max="10" value="0" />
+      </div>
+  </body>
 </html>
